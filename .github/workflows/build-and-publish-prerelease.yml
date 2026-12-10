@@ -10,8 +10,8 @@ on:
 
 env:
   DOTNET_VERSION: '8.0'
-  SOLUTION_PATH: 'src/WoW2.Backbone.Backend.Data.Transportation.sln'
-  TESTS_SOLUTION_PATH: 'tests/WoW2.Backbone.Backend.Data.Transportation.Tests.sln'
+  SOLUTION_PATH: 'src/WoD.Backbone.Backend.Data.Transportation.sln'
+  TESTS_SOLUTION_PATH: 'tests/WoD.Backbone.Backend.Data.Transportation.Tests.sln'
   PACKAGES_PATH: 'src'
   PACKAGE_SOURCE: 'https://api.nuget.org/v3/index.json'
 
